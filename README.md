@@ -1,2 +1,26 @@
-# stride-resume-template
-A one-page A4 resume with a small square photo for sports and fitness coaches, personal trainers and physical education graduates.
+# Stride Resume Template
+
+[Use this template on Transform Resume](https://www.transformresume.com/templates/stride-resume-template?ref=github)
+
+![Stride Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a298d3-bf09-73ed-ab30-ac7ce2d53df1/1797864794771.webp)
+
+[Download the sample PDF](stride-resume-template.pdf)
+
+## About this template
+
+A one-page A4 resume with a small square photo for sports and fitness coaches, personal trainers and physical education graduates. A slim green band carries the name, title and contact line, and certifications come first, followed by a table of athletes and programmes, experience, skills and education. Section titles are small capitals in deep eucalyptus on a thin rule. Hide the photo and the band closes up on its own. Easy for applicant tracking systems and clear in black and white.
+
+## What is Transform Resume
+
+A free resume builder with templates and an AI assistant.
+- Click any line on the page and type. The layout stays put.
+- Your PDF looks exactly like the page you see.
+- Chat with the AI to change your resume for you.
+- Set colors, fonts and spacing until it looks like you.
+- Free to start, no card required.
+
+## How to make a resume with this template
+
+1. Open [Transform Resume](https://www.transformresume.com/?ref=github).
+2. Pick Stride Resume Template in the template gallery.
+3. Add your own details in the editor. Export the PDF.
