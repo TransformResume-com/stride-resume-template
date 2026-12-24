@@ -10,6 +10,14 @@
 
 A one-page A4 resume with a small square photo for sports and fitness coaches, personal trainers and physical education graduates. A slim green band carries the name, title and contact line, and certifications come first, followed by a table of athletes and programmes, experience, skills and education. Section titles are small capitals in deep eucalyptus on a thin rule. Hide the photo and the band closes up on its own. Easy for applicant tracking systems and clear in black and white.
 
+## Who this is for
+
+A one-page A4 resume with a small square photo for sports and fitness coaches, personal trainers and physical education graduates.
+
+## Keywords
+
+Stride resume template, Stride resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
